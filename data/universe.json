@@ -4911,14 +4911,6 @@
   "name": "Lyft, Inc.",
   "sector": "Technology"
  },
- "LYTHF": {
-  "cik": "0001816319",
-  "exchange": "PNK",
-  "industry": "",
-  "market_cap": 14598749184,
-  "name": "Lytus Technologies Holdings PTV",
-  "sector": ""
- },
  "LYTS": {
   "cik": "0000763532",
   "exchange": "NMS",
@@ -9062,6 +9054,14 @@
   "market_cap": 10059009024,
   "name": "Wynn Resorts, Limited",
   "sector": "Consumer Cyclical"
+ },
+ "XIACF": {
+  "cik": "0001748830",
+  "exchange": "PNK",
+  "industry": "Consumer Electronics",
+  "market_cap": 83378061312,
+  "name": "Xiaomi Corp.",
+  "sector": "Technology"
  },
  "XNDU": {
   "cik": "0002097163",
