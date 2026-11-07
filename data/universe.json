@@ -1399,22 +1399,6 @@
   "name": "Bentley Systems, Incorporated",
   "sector": "Technology"
  },
- "BTDPF": {
-  "cik": "0001516324",
-  "exchange": "PNK",
-  "industry": "Residential Construction",
-  "market_cap": 4896042496,
-  "name": "Barratt Developments Plc.",
-  "sector": "Consumer Cyclical"
- },
- "BTDPY": {
-  "cik": "0001516324",
-  "exchange": "PNK",
-  "industry": "Residential Construction",
-  "market_cap": 5469578752,
-  "name": "BARRATT REDROW PLC",
-  "sector": "Consumer Cyclical"
- },
  "BTDR": {
   "cik": "0001899123",
   "exchange": "NCM",
@@ -1558,14 +1542,6 @@
   "market_cap": 6903958016,
   "name": "KANZHUN LIMITED - American Depo",
   "sector": "Communication Services"
- },
- "BZH": {
-  "cik": "0000915840",
-  "exchange": "NYQ",
-  "industry": "Residential Construction",
-  "market_cap": 904749504,
-  "name": "Beazer Homes USA, Inc.",
-  "sector": "Consumer Cyclical"
  },
  "CACC": {
   "cik": "0000885550",
@@ -2645,6 +2621,14 @@
   "industry": "Software - Application",
   "market_cap": 12075840512,
   "name": "Dynatrace, Inc.",
+  "sector": "Technology"
+ },
+ "DTTLF": {
+  "cik": "0001591197",
+  "exchange": "OQX",
+  "industry": "Information Technology Services",
+  "market_cap": 1883499648,
+  "name": "DATATEC",
   "sector": "Technology"
  },
  "DUOL": {
@@ -5367,6 +5351,14 @@
   "name": "Madison Square Garden Entertain",
   "sector": "Communication Services"
  },
+ "MSGK": {
+  "cik": "0001636519",
+  "exchange": "NYQ",
+  "industry": "Entertainment",
+  "market_cap": 7506320896,
+  "name": "MSG Knickerbockers Corp.",
+  "sector": "Communication Services"
+ },
  "MSGS": {
   "cik": "0001636519",
   "exchange": "NYQ",
@@ -6053,6 +6045,14 @@
   "industry": "Semiconductor Equipment & Materials",
   "market_cap": 13552635904,
   "name": "Onto Innovation Inc.",
+  "sector": "Technology"
+ },
+ "OPAY": {
+  "cik": "0002103076",
+  "exchange": "NYQ",
+  "industry": "Software - Infrastructure",
+  "market_cap": 4003529728,
+  "name": "OPay Limited",
   "sector": "Technology"
  },
  "OPFI": {
@@ -7687,6 +7687,14 @@
   "name": "Synopsys, Inc.",
   "sector": "Technology"
  },
+ "SNPTF": {
+  "cik": "0001601992",
+  "exchange": "PNK",
+  "industry": "Electronic Components",
+  "market_cap": 8636365824,
+  "name": "SUNNY OPTICAL TECHNOLOGY GROUP",
+  "sector": "Technology"
+ },
  "SNROF": {
   "cik": "0001584273",
   "exchange": "PNK",
@@ -7741,6 +7749,14 @@
   "industry": "Consumer Electronics",
   "market_cap": 123204247552,
   "name": "Sony Group Corporation",
+  "sector": "Technology"
+ },
+ "SOTGY": {
+  "cik": "0001601992",
+  "exchange": "PNK",
+  "industry": "Electronic Components",
+  "market_cap": 8893630464,
+  "name": "Sunny Optical Technology (Group",
   "sector": "Technology"
  },
  "SOUN": {
