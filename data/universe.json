@@ -207,6 +207,14 @@
   "name": "Affirm Holdings, Inc.",
   "sector": "Financial Services"
  },
+ "AGLT": {
+  "cik": "0002074973",
+  "exchange": "NGM",
+  "industry": "Computer Hardware",
+  "market_cap": 1672128000,
+  "name": "Agility Robotics, Inc.",
+  "sector": "Technology"
+ },
  "AGM": {
   "cik": "0000845877",
   "exchange": "NYQ",
@@ -4623,6 +4631,22 @@
   "name": "Lennar Corporation",
   "sector": "Consumer Cyclical"
  },
+ "LFABF": {
+  "cik": "0001968867",
+  "exchange": "PNK",
+  "industry": "Conglomerates",
+  "market_cap": 14900655104,
+  "name": "LIFCO AB",
+  "sector": "Industrials"
+ },
+ "LFCBY": {
+  "cik": "0001968867",
+  "exchange": "PNK",
+  "industry": "Conglomerates",
+  "market_cap": 13208609792,
+  "name": "Lifco AB",
+  "sector": "Industrials"
+ },
  "LFUS": {
   "cik": "0000889331",
   "exchange": "NMS",
@@ -5357,14 +5381,6 @@
   "industry": "Entertainment",
   "market_cap": 7506320896,
   "name": "MSG Knickerbockers Corp.",
-  "sector": "Communication Services"
- },
- "MSGS": {
-  "cik": "0001636519",
-  "exchange": "NYQ",
-  "industry": "Entertainment",
-  "market_cap": 9547862016,
-  "name": "Madison Square Garden Sports Co",
   "sector": "Communication Services"
  },
  "MSI": {
@@ -6839,14 +6855,6 @@
   "name": "Ralliant Corporation",
   "sector": "Technology"
  },
- "RAMP": {
-  "cik": "0000733269",
-  "exchange": "NYQ",
-  "industry": "Software - Infrastructure",
-  "market_cap": 2289820416,
-  "name": "LiveRamp Holdings, Inc.",
-  "sector": "Technology"
- },
  "RBLX": {
   "cik": "0001315098",
   "exchange": "NYQ",
@@ -7022,6 +7030,14 @@
   "market_cap": 991201664,
   "name": "Cohen & Steers Reit and Preferr",
   "sector": "Financial Services"
+ },
+ "RNSHF": {
+  "cik": "0001584392",
+  "exchange": "PNK",
+  "industry": "Scientific & Technical Instruments",
+  "market_cap": 5200702464,
+  "name": "Renishaw Plc",
+  "sector": "Technology"
  },
  "ROG": {
   "cik": "0000084748",
