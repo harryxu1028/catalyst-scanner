@@ -6063,14 +6063,6 @@
   "name": "Onto Innovation Inc.",
   "sector": "Technology"
  },
- "OPAY": {
-  "cik": "0002103076",
-  "exchange": "NYQ",
-  "industry": "Software - Infrastructure",
-  "market_cap": 4003529728,
-  "name": "OPay Limited",
-  "sector": "Technology"
- },
  "OPFI": {
   "cik": "0001818502",
   "exchange": "NYQ",
@@ -7046,14 +7038,6 @@
   "market_cap": 2332625152,
   "name": "Rogers Corporation",
   "sector": "Technology"
- },
- "ROKU": {
-  "cik": "0001428439",
-  "exchange": "NMS",
-  "industry": "Entertainment",
-  "market_cap": 21060136960,
-  "name": "Roku, Inc.",
-  "sector": "Communication Services"
  },
  "ROL": {
   "cik": "0000084839",
